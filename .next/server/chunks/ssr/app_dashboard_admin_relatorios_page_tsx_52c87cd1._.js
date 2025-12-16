@@ -1,0 +1,74 @@
+module.exports=[7036,a=>{"use strict";var b=a.i(87924),c=a.i(72131),d=a.i(50944),e=a.i(46271),f=a.i(21937),g=a.i(2365),h=a.i(54566),i=a.i(3130),j=a.i(40695),k=a.i(54161),l=a.i(87682),m=a.i(95116),n=a.i(59306),o=a.i(39761),p=a.i(24722),q=a.i(4720),r=a.i(24669),s=a.i(60246),t=a.i(69769),u=a.i(93518),v=a.i(71931),w=a.i(41675),x=a.i(70737),y=a.i(18155),z=a.i(23665),A=a.i(58042),B=a.i(94222),C=a.i(54419),D=a.i(59854),E=a.i(48662),F=a.i(64321),G=a.i(27165),H=a.i(67149),I=a.i(39622),J=a.i(85811),K=a.i(77687);function L(){let a=(0,d.useRouter)(),{user:L,isAuthenticated:M}=(0,f.useAuth)(),{toast:N}=(0,K.useToast)(),[O,P]=(0,c.useState)("REL001"),[Q,R]=(0,c.useState)("all"),[S,T]=(0,c.useState)("TRI002");if((0,c.useEffect)(()=>{M&&L?.type==="admin"||a.push("/")},[M,L,a]),!M||L?.type!=="admin")return null;let U=["#2563EB","#14B8A6","#F97316","#F43F5E","#0EA5E9"];return(0,b.jsxs)("div",{className:"min-h-screen bg-background",children:[(0,b.jsx)(g.DashboardSidebar,{}),(0,b.jsxs)("div",{className:"ml-64 transition-all duration-300",children:[(0,b.jsx)(h.DashboardHeader,{}),(0,b.jsx)("main",{className:"p-6",children:(0,b.jsxs)(e.motion.div,{initial:{opacity:0,y:20},animate:{opacity:1,y:0},className:"space-y-6",children:[(0,b.jsxs)("div",{className:"flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between",children:[(0,b.jsxs)("div",{children:[(0,b.jsxs)("h1",{className:"text-2xl font-bold flex items-center gap-2",children:[(0,b.jsx)(o.BarChart3,{className:"w-7 h-7 text-primary"}),"Relatórios"]}),(0,b.jsx)("p",{className:"text-muted-foreground",children:"Análises e estatísticas do sistema"})]}),(0,b.jsxs)("div",{className:"flex gap-2",children:[(0,b.jsxs)(j.Button,{variant:"outline",onClick:()=>{let a=m.RELATORIOS_DISPONIVEIS.find(a=>a.id===O),b=[],c={};switch(O){case"REL001":b=m.COMPARATIVO_TRIMESTRES.map(a=>({turma:a.turma,t1:a.t1,t2:a.t2,t3:a.t3||""})),c={turma:"Turma",t1:"1º Trim.",t2:"2º Trim.",t3:"3º Trim."};break;case"REL002":b=m.DESEMPENHO_DISCIPLINAS.map(a=>({disciplina:a.disciplina,media:a.media,aprovados:`${a.aprovados}%`})),c={disciplina:"Disciplina",media:"Média",aprovados:"Taxa Aprovação"};break;case"REL005":b=m.EVOLUCAO_MATRICULAS,c={ano:"Ano",alunos:"Alunos",professores:"Professores"};break;default:b=m.DISTRIBUICAO_CURSOS.map(a=>({curso:a.nome,alunos:a.value})),c={curso:"Curso",alunos:"Alunos"}}(0,n.exportToCSV)(b,`${a?.nome.replace(/ /g,"_")}_${new Date().toISOString().split("T")[0]}`,c),N({title:"Exportação concluída",description:`Relat\xf3rio "${a?.nome}" exportado com sucesso.`})},className:"gap-2 bg-transparent",children:[(0,b.jsx)(p.FileSpreadsheet,{className:"w-4 h-4"}),"Excel"]}),(0,b.jsxs)(j.Button,{variant:"outline",onClick:()=>{let a=m.RELATORIOS_DISPONIVEIS.find(a=>a.id===O),b=`
+      <div class="header">
+        <h1>Instituto Polit\xe9cnico do Mayombe</h1>
+        <p>${a?.nome}</p>
+        <p style="margin-top: 10px;">Gerado em: ${new Date().toLocaleDateString("pt-AO",{dateStyle:"full"})}</p>
+      </div>
+
+      <div class="info-grid" style="grid-template-columns: repeat(4, 1fr);">
+        <div class="info-item">
+          <label>Total Alunos</label>
+          <span>${m.ADMIN_STATS.totalAlunos}</span>
+        </div>
+        <div class="info-item">
+          <label>Professores</label>
+          <span>${m.ADMIN_STATS.totalProfessores}</span>
+        </div>
+        <div class="info-item">
+          <label>Taxa Aprova\xe7\xe3o</label>
+          <span>${m.ADMIN_STATS.taxaAprovacao}%</span>
+        </div>
+        <div class="info-item">
+          <label>M\xe9dia Geral</label>
+          <span>${m.ADMIN_STATS.mediaGeral}</span>
+        </div>
+      </div>
+
+      <h3 style="margin: 20px 0 10px; color: #0F172A;">Comparativo por Turma</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Turma</th>
+            <th class="text-center">1\xba Trimestre</th>
+            <th class="text-center">2\xba Trimestre</th>
+            <th class="text-center">3\xba Trimestre</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${m.COMPARATIVO_TRIMESTRES.map(a=>`
+            <tr>
+              <td>${a.turma}</td>
+              <td class="text-center">${a.t1}</td>
+              <td class="text-center">${a.t2}</td>
+              <td class="text-center">${a.t3||"-"}</td>
+            </tr>
+          `).join("")}
+        </tbody>
+      </table>
+
+      <h3 style="margin: 20px 0 10px; color: #0F172A;">Desempenho por Disciplina</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Disciplina</th>
+            <th class="text-center">M\xe9dia</th>
+            <th class="text-center">Taxa Aprova\xe7\xe3o</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${m.DESEMPENHO_DISCIPLINAS.map(a=>`
+            <tr>
+              <td>${a.disciplina}</td>
+              <td class="text-center font-bold ${a.media>=10?"text-success":"text-danger"}">${a.media}</td>
+              <td class="text-center">${a.aprovados}%</td>
+            </tr>
+          `).join("")}
+        </tbody>
+      </table>
+
+      <div class="print-date">
+        Relat\xf3rio gerado pelo Sistema de Gest\xe3o Escolar do IPM
+      </div>
+    `;(0,n.generatePrintContent)(`Relat\xf3rio - ${a?.nome}`,b),N({title:"PDF gerado",description:"O relatório foi aberto para impressão."})},className:"gap-2 bg-transparent",children:[(0,b.jsx)(q.FileText,{className:"w-4 h-4"}),"PDF"]}),(0,b.jsxs)(j.Button,{variant:"outline",onClick:()=>window.print(),className:"gap-2",children:[(0,b.jsx)(v.Printer,{className:"w-4 h-4"}),"Imprimir"]})]})]}),(0,b.jsx)(i.Card,{children:(0,b.jsx)(i.CardContent,{className:"p-4",children:(0,b.jsxs)("div",{className:"flex flex-wrap gap-4",children:[(0,b.jsxs)(l.Select,{value:O,onValueChange:P,children:[(0,b.jsx)(l.SelectTrigger,{className:"w-64",children:(0,b.jsx)(l.SelectValue,{placeholder:"Tipo de Relatório"})}),(0,b.jsx)(l.SelectContent,{children:m.RELATORIOS_DISPONIVEIS.map(a=>(0,b.jsx)(l.SelectItem,{value:a.id,children:a.nome},a.id))})]}),(0,b.jsxs)(l.Select,{value:Q,onValueChange:R,children:[(0,b.jsx)(l.SelectTrigger,{className:"w-48",children:(0,b.jsx)(l.SelectValue,{placeholder:"Curso"})}),(0,b.jsxs)(l.SelectContent,{children:[(0,b.jsx)(l.SelectItem,{value:"all",children:"Todos os Cursos"}),m.CURSOS.map(a=>(0,b.jsx)(l.SelectItem,{value:a.id,children:a.sigla},a.id))]})]}),(0,b.jsxs)(l.Select,{value:S,onValueChange:T,children:[(0,b.jsx)(l.SelectTrigger,{className:"w-48",children:(0,b.jsx)(l.SelectValue,{placeholder:"Período"})}),(0,b.jsx)(l.SelectContent,{children:m.TRIMESTRES.map(a=>(0,b.jsx)(l.SelectItem,{value:a.id,children:a.nome},a.id))})]})]})})}),(0,b.jsxs)("div",{className:"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4",children:[(0,b.jsx)(i.Card,{children:(0,b.jsxs)(i.CardContent,{className:"p-4 flex items-center gap-3",children:[(0,b.jsx)("div",{className:"w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center",children:(0,b.jsx)(s.Users,{className:"w-5 h-5 text-primary"})}),(0,b.jsxs)("div",{children:[(0,b.jsx)("p",{className:"text-2xl font-bold",children:m.ADMIN_STATS.totalAlunos}),(0,b.jsx)("p",{className:"text-xs text-muted-foreground",children:"Total Alunos"})]})]})}),(0,b.jsx)(i.Card,{children:(0,b.jsxs)(i.CardContent,{className:"p-4 flex items-center gap-3",children:[(0,b.jsx)("div",{className:"w-10 h-10 rounded-xl bg-secondary/10 flex items-center justify-center",children:(0,b.jsx)(t.GraduationCap,{className:"w-5 h-5 text-secondary"})}),(0,b.jsxs)("div",{children:[(0,b.jsx)("p",{className:"text-2xl font-bold",children:m.ADMIN_STATS.totalProfessores}),(0,b.jsx)("p",{className:"text-xs text-muted-foreground",children:"Professores"})]})]})}),(0,b.jsx)(i.Card,{children:(0,b.jsxs)(i.CardContent,{className:"p-4 flex items-center gap-3",children:[(0,b.jsx)("div",{className:"w-10 h-10 rounded-xl bg-success/10 flex items-center justify-center",children:(0,b.jsx)(u.Award,{className:"w-5 h-5 text-success"})}),(0,b.jsxs)("div",{children:[(0,b.jsxs)("p",{className:"text-2xl font-bold text-success",children:[m.ADMIN_STATS.taxaAprovacao,"%"]}),(0,b.jsx)("p",{className:"text-xs text-muted-foreground",children:"Taxa Aprovação"})]})]})}),(0,b.jsx)(i.Card,{children:(0,b.jsxs)(i.CardContent,{className:"p-4 flex items-center gap-3",children:[(0,b.jsx)("div",{className:"w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center",children:(0,b.jsx)(r.TrendingUp,{className:"w-5 h-5 text-accent"})}),(0,b.jsxs)("div",{children:[(0,b.jsx)("p",{className:"text-2xl font-bold",children:m.ADMIN_STATS.mediaGeral}),(0,b.jsx)("p",{className:"text-xs text-muted-foreground",children:"Média Geral"})]})]})})]}),(0,b.jsxs)("div",{className:"grid grid-cols-1 lg:grid-cols-2 gap-6",children:[(0,b.jsxs)(i.Card,{children:[(0,b.jsxs)(i.CardHeader,{children:[(0,b.jsxs)(i.CardTitle,{className:"flex items-center gap-2",children:[(0,b.jsx)(r.TrendingUp,{className:"w-5 h-5 text-primary"}),"Evolução de Matrículas"]}),(0,b.jsx)(i.CardDescription,{children:"Crescimento ao longo dos anos"})]}),(0,b.jsx)(i.CardContent,{children:(0,b.jsx)(E.ResponsiveContainer,{width:"100%",height:280,children:(0,b.jsxs)(I.AreaChart,{data:m.EVOLUCAO_MATRICULAS,children:[(0,b.jsx)("defs",{children:(0,b.jsxs)("linearGradient",{id:"colorAlunos",x1:"0",y1:"0",x2:"0",y2:"1",children:[(0,b.jsx)("stop",{offset:"5%",stopColor:"#2563EB",stopOpacity:.3}),(0,b.jsx)("stop",{offset:"95%",stopColor:"#2563EB",stopOpacity:0})]})}),(0,b.jsx)(C.CartesianGrid,{strokeDasharray:"3 3",className:"stroke-muted"}),(0,b.jsx)(A.XAxis,{dataKey:"ano",className:"text-xs"}),(0,b.jsx)(B.YAxis,{className:"text-xs"}),(0,b.jsx)(D.Tooltip,{contentStyle:{backgroundColor:"rgb(var(--card))",border:"1px solid rgb(var(--border))",borderRadius:"12px"}}),(0,b.jsx)(J.Area,{type:"monotone",dataKey:"alunos",stroke:"#2563EB",strokeWidth:3,fill:"url(#colorAlunos)"})]})})})]}),(0,b.jsxs)(i.Card,{children:[(0,b.jsxs)(i.CardHeader,{children:[(0,b.jsxs)(i.CardTitle,{className:"flex items-center gap-2",children:[(0,b.jsx)(x.School,{className:"w-5 h-5 text-secondary"}),"Alunos por Curso"]}),(0,b.jsx)(i.CardDescription,{children:"Distribuição actual"})]}),(0,b.jsxs)(i.CardContent,{children:[(0,b.jsx)(E.ResponsiveContainer,{width:"100%",height:220,children:(0,b.jsxs)(F.PieChart,{children:[(0,b.jsx)(G.Pie,{data:m.DISTRIBUICAO_CURSOS,cx:"50%",cy:"50%",innerRadius:50,outerRadius:80,paddingAngle:3,dataKey:"value",children:m.DISTRIBUICAO_CURSOS.map((a,c)=>(0,b.jsx)(H.Cell,{fill:U[c%U.length]},`cell-${c}`))}),(0,b.jsx)(D.Tooltip,{})]})}),(0,b.jsx)("div",{className:"grid grid-cols-2 gap-2 mt-2",children:m.DISTRIBUICAO_CURSOS.map((a,c)=>(0,b.jsxs)("div",{className:"flex items-center gap-2 text-xs",children:[(0,b.jsx)("div",{className:"w-3 h-3 rounded-full",style:{backgroundColor:U[c]}}),(0,b.jsxs)("span",{className:"truncate",children:[a.sigla,": ",a.value]})]},a.nome))})]})]})]}),(0,b.jsxs)(i.Card,{children:[(0,b.jsxs)(i.CardHeader,{children:[(0,b.jsxs)(i.CardTitle,{className:"flex items-center gap-2",children:[(0,b.jsx)(o.BarChart3,{className:"w-5 h-5 text-accent"}),"Desempenho por Disciplina"]}),(0,b.jsx)(i.CardDescription,{children:"Média e taxa de aprovação"})]}),(0,b.jsx)(i.CardContent,{children:(0,b.jsx)(E.ResponsiveContainer,{width:"100%",height:300,children:(0,b.jsxs)(y.BarChart,{data:m.DESEMPENHO_DISCIPLINAS,layout:"vertical",children:[(0,b.jsx)(C.CartesianGrid,{strokeDasharray:"3 3",className:"stroke-muted",horizontal:!1}),(0,b.jsx)(A.XAxis,{type:"number",domain:[0,20],className:"text-xs"}),(0,b.jsx)(B.YAxis,{dataKey:"disciplina",type:"category",width:80,className:"text-xs"}),(0,b.jsx)(D.Tooltip,{contentStyle:{backgroundColor:"rgb(var(--card))",border:"1px solid rgb(var(--border))",borderRadius:"12px"}}),(0,b.jsx)(z.Bar,{dataKey:"media",name:"Média",fill:"#2563EB",radius:[0,4,4,0]})]})})})]}),(0,b.jsxs)(i.Card,{children:[(0,b.jsxs)(i.CardHeader,{children:[(0,b.jsxs)(i.CardTitle,{className:"flex items-center gap-2",children:[(0,b.jsx)(w.Calendar,{className:"w-5 h-5 text-success"}),"Comparativo Trimestral por Turma"]}),(0,b.jsx)(i.CardDescription,{children:"Evolução das médias por trimestre"})]}),(0,b.jsx)(i.CardContent,{children:(0,b.jsx)("div",{className:"rounded-xl border border-border overflow-hidden",children:(0,b.jsxs)("table",{className:"w-full",children:[(0,b.jsx)("thead",{children:(0,b.jsxs)("tr",{className:"bg-muted/50",children:[(0,b.jsx)("th",{className:"text-left py-3 px-4 font-semibold",children:"Turma"}),(0,b.jsx)("th",{className:"text-center py-3 px-4 font-semibold",children:"1º Trimestre"}),(0,b.jsx)("th",{className:"text-center py-3 px-4 font-semibold",children:"2º Trimestre"}),(0,b.jsx)("th",{className:"text-center py-3 px-4 font-semibold",children:"3º Trimestre"}),(0,b.jsx)("th",{className:"text-center py-3 px-4 font-semibold",children:"Variação"})]})}),(0,b.jsx)("tbody",{children:m.COMPARATIVO_TRIMESTRES.map(a=>{let c=a.t2-a.t1;return(0,b.jsxs)("tr",{className:"border-t border-border",children:[(0,b.jsx)("td",{className:"py-3 px-4 font-medium",children:a.turma}),(0,b.jsx)("td",{className:"text-center py-3 px-4",children:a.t1}),(0,b.jsx)("td",{className:"text-center py-3 px-4",children:a.t2}),(0,b.jsx)("td",{className:"text-center py-3 px-4",children:a.t3??"-"}),(0,b.jsx)("td",{className:"text-center py-3 px-4",children:(0,b.jsxs)(k.Badge,{className:c>=0?"bg-success/20 text-success border-0":"bg-destructive/20 text-destructive border-0",children:[c>=0?"+":"",c.toFixed(1)]})})]},a.turma)})})]})})})]}),(0,b.jsxs)(i.Card,{children:[(0,b.jsxs)(i.CardHeader,{children:[(0,b.jsx)(i.CardTitle,{children:"Relatórios Disponíveis"}),(0,b.jsx)(i.CardDescription,{children:"Selecione um relatório para gerar"})]}),(0,b.jsx)(i.CardContent,{children:(0,b.jsx)("div",{className:"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4",children:m.RELATORIOS_DISPONIVEIS.map(a=>(0,b.jsx)("div",{className:`p-4 rounded-xl border cursor-pointer transition-all hover:shadow-md ${O===a.id?"border-primary bg-primary/5":"border-border"}`,onClick:()=>P(a.id),children:(0,b.jsxs)("div",{className:"flex items-start gap-3",children:[(0,b.jsx)("div",{className:"w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center",children:(0,b.jsx)(q.FileText,{className:"w-5 h-5 text-primary"})}),(0,b.jsxs)("div",{className:"flex-1",children:[(0,b.jsx)("p",{className:"font-semibold",children:a.nome}),(0,b.jsx)("p",{className:"text-xs text-muted-foreground mt-1",children:a.descricao}),(0,b.jsx)(k.Badge,{variant:"outline",className:"mt-2 text-xs capitalize",children:a.tipo})]})]})},a.id))})})]})]})})]})]})}a.s(["default",()=>L])}];
+
+//# sourceMappingURL=app_dashboard_admin_relatorios_page_tsx_52c87cd1._.js.map

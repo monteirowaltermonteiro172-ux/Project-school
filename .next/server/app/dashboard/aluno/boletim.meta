@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/aluno/layout,_N_T_/dashboard/aluno/boletim/layout,_N_T_/dashboard/aluno/boletim/page,_N_T_/dashboard/aluno/boletim"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/dashboard/aluno/boletim/__PAGE__",
+    "/dashboard/aluno/boletim",
+    "/dashboard/aluno",
+    "/dashboard",
+    "/_index",
+    "/_head"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/professor/layout,_N_T_/dashboard/professor/mensagens/layout,_N_T_/dashboard/professor/mensagens/page,_N_T_/dashboard/professor/mensagens"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/dashboard/professor/mensagens/__PAGE__",
+    "/dashboard/professor/mensagens",
+    "/dashboard/professor",
+    "/dashboard",
+    "/_index",
+    "/_head"
+  ]
+}

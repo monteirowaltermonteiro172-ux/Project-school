@@ -1,0 +1,1849 @@
+[00:00:06.161] Server  LOG     
+[00:00:06.162] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:06.162] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:06.164] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:06.164] Server  LOG     
+[00:00:06.165] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:06.166] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:06.166] Server  LOG     
+[00:00:07.619] Server  LOG      ✓ Ready in 5.1s
+[00:12:17.398] Server  LOG      ○ Compiling / ...
+[00:12:32.564] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:33.448] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+      <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="page.tsx">
+                <SegmentTrieNode>
+                <HomePage>
+                  <main className="min-h-scre...">
+                    <Header>
+                    <HeroSection>
+                      <section className="relative m...">
+                        <div>
+                        <ParticleField>
+                          <div className="absolute i...">
+                            <motion.div className="absolute w..." style={{left:"67.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "67.11313379632153%"
+-                                 left: "30.9405%"
++                                 top: "30.340226270498537%"
+-                                 top: "91.6607%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"33.9...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "33.941204972768034%"
+-                                 left: "64.4112%"
++                                 top: "7.762515358299826%"
+-                                 top: "98.7794%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"28.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "28.88919251878541%"
+-                                 left: "47.8118%"
++                                 top: "66.15233919912478%"
+-                                 top: "52.1349%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"28.3...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "28.382359342981868%"
+-                                 left: "4.65266%"
++                                 top: "87.8780515680524%"
+-                                 top: "50.9449%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"83.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "83.12521746623747%"
+-                                 left: "25.2997%"
++                                 top: "72.13735743982551%"
+-                                 top: "21.467%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"27.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "27.821718138925633%"
+-                                 left: "42.4799%"
++                                 top: "18.121124451491855%"
+-                                 top: "2.36347%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"55.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "55.590289986525434%"
+-                                 left: "90.1275%"
++                                 top: "80.80566380964788%"
+-                                 top: "60.614%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"87.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "87.11255018092046%"
+-                                 left: "38.0818%"
++                                 top: "61.85635037818461%"
+-                                 top: "16.3244%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"72.4...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "72.41207278663119%"
+-                                 left: "40.602%"
++                                 top: "87.04795678463623%"
+-                                 top: "13.3245%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"41.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "41.241133471404325%"
+-                                 left: "67.7628%"
++                                 top: "93.00750939376391%"
+-                                 top: "51.2941%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"87.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "87.25584522477533%"
+-                                 left: "47.2036%"
++                                 top: "72.63588338437366%"
+-                                 top: "68.9998%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"53.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "53.68665919534067%"
+-                                 left: "95.3533%"
++                                 top: "16.989681891223828%"
+-                                 top: "9.23896%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"41.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "41.627644568125866%"
+-                                 left: "58.4704%"
++                                 top: "26.131657677625608%"
+-                                 top: "16.1178%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"67.4...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "67.46095401353567%"
+-                                 left: "51.3349%"
++                                 top: "89.91403115243057%"
+-                                 top: "54.2474%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"51.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "51.89042014596753%"
+-                                 left: "52.4936%"
++                                 top: "83.31090373721351%"
+-                                 top: "94.2787%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"40.4...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "40.42667009173635%"
+-                                 left: "94.0036%"
++                                 top: "81.89041988918663%"
+-                                 top: "1.76586%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"87.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "87.74599188452203%"
+-                                 left: "83.4481%"
++                                 top: "58.882148977771564%"
+-                                 top: "47.8455%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"14.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "14.203544799755507%"
+-                                 left: "17.2885%"
++                                 top: "1.7257242404495776%"
+-                                 top: "98.1175%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"3.89...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "3.892615415479417%"
+-                                 left: "96.0672%"
++                                 top: "43.771110997363614%"
+-                                 top: "74.2299%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"15.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "15.23046964264465%"
+-                                 left: "47.0419%"
++                                 top: "45.40424031023337%"
+-                                 top: "92.9707%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                        ...
+                    ...
+              ...
+            ...
+
+[00:12:33.912] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:12:33.912] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:12:33.912] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553360244}
+[00:13:18.850] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+      <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="page.tsx">
+                <SegmentTrieNode>
+                <HomePage>
+                  <main className="min-h-scre...">
+                    <Header>
+                    <HeroSection>
+                      <section className="relative m...">
+                        <div>
+                        <ParticleField>
+                          <div className="absolute i...">
+                            <motion.div className="absolute w..." style={{left:"39.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "39.2417332477015%"
+-                                 left: "13.7814%"
++                                 top: "94.53479722527756%"
+-                                 top: "58.7687%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"48.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "48.12262962884477%"
+-                                 left: "21.6147%"
++                                 top: "36.83051264531%"
+-                                 top: "69.2649%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"32.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "32.619887882638054%"
+-                                 left: "7.47895%"
++                                 top: "44.402323149369515%"
+-                                 top: "46.5112%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"31.0...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "31.046946244812812%"
+-                                 left: "51.2508%"
++                                 top: "96.34945250095818%"
+-                                 top: "90.7291%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"1.06...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "1.0676172669515704%"
+-                                 left: "85.3813%"
++                                 top: "44.7509946111626%"
+-                                 top: "15.8354%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"66.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "66.89027779905985%"
+-                                 left: "26.8537%"
++                                 top: "74.61565415624172%"
+-                                 top: "8.83239%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"11.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "11.558081244519025%"
+-                                 left: "77.774%"
++                                 top: "28.117068750955255%"
+-                                 top: "80.4489%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"76.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "76.82011373592607%"
+-                                 left: "17.0441%"
++                                 top: "98.3172931657128%"
+-                                 top: "92.3328%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"34.0...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "34.071546680755475%"
+-                                 left: "46.4663%"
++                                 top: "82.82291461055138%"
+-                                 top: "74.0246%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"54.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "54.849264991604606%"
+-                                 left: "43.9629%"
++                                 top: "39.65264587097531%"
+-                                 top: "54.7547%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"55.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "55.685013483948765%"
+-                                 left: "32.1617%"
++                                 top: "8.958410006904883%"
+-                                 top: "52.3028%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"39.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "39.14544263739326%"
+-                                 left: "73.3949%"
++                                 top: "89.13355126353234%"
+-                                 top: "80.0946%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"48.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "48.2899838357324%"
+-                                 left: "90.2959%"
++                                 top: "84.57695308443061%"
+-                                 top: "95.9583%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"51.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "51.75192780715473%"
+-                                 left: "27.2685%"
++                                 top: "75.33243580919863%"
+-                                 top: "31.6752%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"23.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "23.5976328256274%"
+-                                 left: "15.6194%"
++                                 top: "73.67421789582814%"
+-                                 top: "18.2388%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"81.0...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "81.07332123655037%"
+-                                 left: "45.6544%"
++                                 top: "5.0997228507775%"
+-                                 top: "68.7768%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"90.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "90.14283131374401%"
+-                                 left: "51.1803%"
++                                 top: "77.63964714365032%"
+-                                 top: "40.4083%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"57.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "57.73296613657523%"
+-                                 left: "82.9725%"
++                                 top: "95.14750912759214%"
+-                                 top: "13.1251%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"95.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "95.1386519008683%"
+-                                 left: "56.7235%"
++                                 top: "41.527500487596825%"
+-                                 top: "79.1202%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"59.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "59.56268218989317%"
+-                                 left: "91.0234%"
++                                 top: "1.7564938071328084%"
+-                                 top: "66.5517%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                        ...
+                    ...
+              ...
+            ...
+
+[00:13:19.562] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:13:19.562] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:13:19.562] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553405846}
+[00:14:30.996] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+      <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="page.tsx">
+                <SegmentTrieNode>
+                <HomePage>
+                  <main className="min-h-scre...">
+                    <Header>
+                    <HeroSection>
+                      <section className="relative m...">
+                        <div>
+                        <ParticleField>
+                          <div className="absolute i...">
+                            <motion.div className="absolute w..." style={{left:"28.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "28.511607608202983%"
+-                                 left: "98.8456%"
++                                 top: "43.614299515090494%"
+-                                 top: "93.6647%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"58.9...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "58.9778522465634%"
+-                                 left: "13.4781%"
++                                 top: "55.40798631776792%"
+-                                 top: "79.9389%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"12.4...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "12.490799203541892%"
+-                                 left: "65.2141%"
++                                 top: "78.35252312163841%"
+-                                 top: "97.9805%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"98.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "98.83950599163119%"
+-                                 left: "63.7885%"
++                                 top: "14.470694802822393%"
+-                                 top: "62.8875%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"57.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "57.60531208108668%"
+-                                 left: "34.1584%"
++                                 top: "85.12074051528063%"
+-                                 top: "9.00061%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"0.48...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "0.48607385021282035%"
+-                                 left: "20.0609%"
++                                 top: "85.48809436746234%"
+-                                 top: "82.1067%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"87.3...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "87.31233117109815%"
+-                                 left: "77.2878%"
++                                 top: "18.822101964468917%"
+-                                 top: "89.9387%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"71.3...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "71.31473436562953%"
+-                                 left: "5.53089%"
++                                 top: "93.365658245177%"
+-                                 top: "54.7795%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"96.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "96.60829714158137%"
+-                                 left: "66.9903%"
++                                 top: "69.02132610230713%"
+-                                 top: "48.7534%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"95.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "95.55517224100761%"
+-                                 left: "81.4915%"
++                                 top: "2.1603887675046174%"
+-                                 top: "6.43475%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"64.4...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "64.46640226017364%"
+-                                 left: "54.581%"
++                                 top: "81.88589558748929%"
+-                                 top: "38.3751%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"82.0...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "82.05725801738492%"
+-                                 left: "91.1577%"
++                                 top: "57.38790692533191%"
+-                                 top: "12.4738%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"49.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "49.28907687557707%"
+-                                 left: "57.1546%"
++                                 top: "33.339792232093146%"
+-                                 top: "13.6229%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"84.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "84.16700406805366%"
+-                                 left: "64.7661%"
++                                 top: "4.406232633179108%"
+-                                 top: "34.5434%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"0.19...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "0.19847620716643144%"
+-                                 left: "87.4709%"
++                                 top: "27.001937722030377%"
+-                                 top: "62.1315%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"72.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "72.2344328993307%"
+-                                 left: "84.7282%"
++                                 top: "35.73248891319773%"
+-                                 top: "13.9356%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"63.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "63.68399347040492%"
+-                                 left: "87.2139%"
++                                 top: "30.364202749766335%"
+-                                 top: "73.0571%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"6.97...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "6.97737848757779%"
+-                                 left: "99.6211%"
++                                 top: "21.940224073520852%"
+-                                 top: "64.3105%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"38.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "38.254229148602036%"
+-                                 left: "73.9583%"
++                                 top: "51.95342365130994%"
+-                                 top: "24.5965%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"89.3...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "89.36987788241233%"
+-                                 left: "38.8187%"
++                                 top: "64.06951770489653%"
+-                                 top: "36.1261%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                        ...
+                    ...
+              ...
+            ...
+
+[00:14:31.252] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:14:31.252] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:14:31.253] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553477531}
+[00:14:58.069] Server  LOG      ○ Compiling /login/aluno ...
+[00:15:05.169] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login/aluno color: rgb(120, 120, 120) color: inherit {"dp":"/login/aluno","o":"http://localhost:3000/login/aluno","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553511475}
+[00:15:29.716] Server  LOG      ○ Compiling /dashboard/aluno ...
+[00:15:36.079] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/aluno color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/aluno","o":"http://localhost:3000/dashboard/aluno","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553542203}
+[00:16:27.354] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:28.380] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+      <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="page.tsx">
+                <SegmentTrieNode>
+                <HomePage>
+                  <main className="min-h-scre...">
+                    <Header>
+                    <HeroSection>
+                      <section className="relative m...">
+                        <div>
+                        <ParticleField>
+                          <div className="absolute i...">
+                            <motion.div className="absolute w..." style={{left:"43.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "43.1021268868121%"
+-                                 left: "49.829%"
++                                 top: "36.66759392617679%"
+-                                 top: "77.1147%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"44.3...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "44.33146923071577%"
+-                                 left: "5.97553%"
++                                 top: "89.55424536742697%"
+-                                 top: "44.7396%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"19.9...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "19.901545354808047%"
+-                                 left: "14.2485%"
++                                 top: "94.21655086248444%"
+-                                 top: "91.8511%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"57.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "57.53284219531558%"
+-                                 left: "57.3711%"
++                                 top: "7.081516492629425%"
+-                                 top: "72.5052%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"47.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "47.75848023418513%"
+-                                 left: "71.8946%"
++                                 top: "67.48393722395973%"
+-                                 top: "23.368%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"24.9...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "24.946351856249606%"
+-                                 left: "97.6111%"
++                                 top: "64.19497925695225%"
+-                                 top: "79.3902%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"13.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "13.20329405113403%"
+-                                 left: "96.0712%"
++                                 top: "79.26224746073105%"
+-                                 top: "41.7203%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"90.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "90.76001166386324%"
+-                                 left: "31.3836%"
++                                 top: "9.28606865305619%"
+-                                 top: "47.4797%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"61.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "61.83186499654819%"
+-                                 left: "69.7753%"
++                                 top: "68.93406612007082%"
+-                                 top: "9.40321%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"42.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "42.682434434583136%"
+-                                 left: "50.8486%"
++                                 top: "80.84706721143098%"
+-                                 top: "27.5216%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"13.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "13.516218276307901%"
+-                                 left: "71.3562%"
++                                 top: "19.795069346386384%"
+-                                 top: "27.7649%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"69.0...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "69.06538750968353%"
+-                                 left: "77.939%"
++                                 top: "62.674174042751574%"
+-                                 top: "98.0846%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"92.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "92.19136022626421%"
+-                                 left: "55.3896%"
++                                 top: "73.65408873668477%"
+-                                 top: "25.7862%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"5.82...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "5.829307231159242%"
+-                                 left: "0.984865%"
++                                 top: "49.390780154470946%"
+-                                 top: "20.8065%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"81.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "81.16838069854967%"
+-                                 left: "76.3864%"
++                                 top: "32.16702169323876%"
+-                                 top: "3.81605%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"7.89...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "7.89013910270725%"
+-                                 left: "62.5911%"
++                                 top: "59.33471568431968%"
+-                                 top: "28.7832%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"46.4...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "46.418489398357075%"
+-                                 left: "74.0369%"
++                                 top: "36.64516440207133%"
+-                                 top: "65.3523%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"80.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "80.77638961348367%"
+-                                 left: "88.0557%"
++                                 top: "96.95914594454138%"
+-                                 top: "81.2801%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"1.42...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "1.42456264904407%"
+-                                 left: "54.5996%"
++                                 top: "2.534793210335562%"
+-                                 top: "65.4234%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"94.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "94.12693454696537%"
+-                                 left: "43.7921%"
++                                 top: "14.34740847674707%"
+-                                 top: "40.1937%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                        ...
+                    ...
+              ...
+            ...
+
+[00:16:29.735] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:29.735] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:16:29.735] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553596065}
+[00:16:37.914] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:39.073] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+      <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="page.tsx">
+                <SegmentTrieNode>
+                <HomePage>
+                  <main className="min-h-scre...">
+                    <Header>
+                    <HeroSection>
+                      <section className="relative m...">
+                        <div>
+                        <ParticleField>
+                          <div className="absolute i...">
+                            <motion.div className="absolute w..." style={{left:"91.0...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "91.03567870680142%"
+-                                 left: "82.0544%"
++                                 top: "80.66383571981326%"
+-                                 top: "57.7474%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"24.0...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "24.013715482992982%"
+-                                 left: "68.413%"
++                                 top: "25.171406506156092%"
+-                                 top: "34.1577%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"41.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "41.55236657872754%"
+-                                 left: "66.6708%"
++                                 top: "60.63499325424756%"
+-                                 top: "45.5909%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"34.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "34.26723265611006%"
+-                                 left: "73.8184%"
++                                 top: "61.12104534922147%"
+-                                 top: "67.8198%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"57.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "57.67356751818782%"
+-                                 left: "72.4659%"
++                                 top: "94.45973309196962%"
+-                                 top: "46.7997%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"81.4...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "81.4853376409858%"
+-                                 left: "75.1728%"
++                                 top: "21.823639065768408%"
+-                                 top: "66.1859%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"70.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "70.85511438529906%"
+-                                 left: "28.0228%"
++                                 top: "40.35816238266566%"
+-                                 top: "54.7975%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"99.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "99.80468861508179%"
+-                                 left: "94.6453%"
++                                 top: "10.076132528949945%"
+-                                 top: "26.2941%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"77.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "77.6839338247007%"
+-                                 left: "9.57801%"
++                                 top: "12.728791023680175%"
+-                                 top: "33.4043%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"43.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "43.533918763059255%"
+-                                 left: "51.0278%"
++                                 top: "7.894053131945222%"
+-                                 top: "76.1488%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"91.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "91.70565641247435%"
+-                                 left: "64.6642%"
++                                 top: "85.18616612328898%"
+-                                 top: "58.0955%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"65.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "65.65517745018981%"
+-                                 left: "2.3021%"
++                                 top: "40.317083589565705%"
+-                                 top: "88.8325%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"28.4...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "28.460341124288078%"
+-                                 left: "38.0052%"
++                                 top: "65.2949468206468%"
+-                                 top: "31.3749%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"7.83...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "7.833339422661667%"
+-                                 left: "76.2565%"
++                                 top: "36.602413734864136%"
+-                                 top: "66.9842%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"10.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "10.54813848496724%"
+-                                 left: "51.7454%"
++                                 top: "0.2538106725522904%"
+-                                 top: "14.9707%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"86.3...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "86.30672913849835%"
+-                                 left: "9.73815%"
++                                 top: "73.37053889421924%"
+-                                 top: "68.7254%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"27.9...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "27.930490918865658%"
+-                                 left: "78.7526%"
++                                 top: "12.28244433638518%"
+-                                 top: "31.5263%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"39.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "39.27717019584785%"
+-                                 left: "53.579%"
++                                 top: "88.13374239157483%"
+-                                 top: "73.3593%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"74.3...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "74.3658194445049%"
+-                                 left: "32.9184%"
++                                 top: "5.205624931685449%"
+-                                 top: "59.2569%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"28.9...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "28.906882610497842%"
+-                                 left: "77.8002%"
++                                 top: "34.79827319445845%"
+-                                 top: "22.7736%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                        ...
+                    ...
+              ...
+            ...
+
+[00:16:39.381] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:39.381] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:16:39.382] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553605588}
+[00:17:03.058] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login/aluno color: rgb(120, 120, 120) color: inherit {"dp":"/login/aluno","o":"http://localhost:3000/login/aluno","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553629395}
+[00:17:18.508] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/aluno color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/aluno","o":"http://localhost:3000/dashboard/aluno","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553644672}
+[00:17:41.100] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/aluno/notas color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/aluno/notas","o":"http://localhost:3000/dashboard/aluno/notas","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553667421}
+[00:17:52.779] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/aluno/boletim color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/aluno/boletim","o":"http://localhost:3000/dashboard/aluno/boletim","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553679031}
+[00:18:10.658] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/aluno/horario color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/aluno/horario","o":"http://localhost:3000/dashboard/aluno/horario","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553696980}
+[00:18:19.126] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/aluno/historico color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/aluno/historico","o":"http://localhost:3000/dashboard/aluno/historico","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553705351}
+[00:18:34.134] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/aluno/avisos color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/aluno/avisos","o":"http://localhost:3000/dashboard/aluno/avisos","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553720456}
+[00:18:44.790] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/aluno/perfil color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/aluno/perfil","o":"http://localhost:3000/dashboard/aluno/perfil","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553731111}
+[00:18:51.194] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:52.113] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+      <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="page.tsx">
+                <SegmentTrieNode>
+                <HomePage>
+                  <main className="min-h-scre...">
+                    <Header>
+                    <HeroSection>
+                      <section className="relative m...">
+                        <div>
+                        <ParticleField>
+                          <div className="absolute i...">
+                            <motion.div className="absolute w..." style={{left:"2.11...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "2.1193072510148014%"
+-                                 left: "32.9704%"
++                                 top: "94.75259811196358%"
+-                                 top: "88.4851%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"96.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "96.59827304686814%"
+-                                 left: "48.789%"
++                                 top: "37.42800247829439%"
+-                                 top: "33.3479%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"73.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "73.64172567995%"
+-                                 left: "4.23747%"
++                                 top: "69.76480741605924%"
+-                                 top: "23.9813%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"17.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "17.72640983047985%"
+-                                 left: "70.6838%"
++                                 top: "78.77163562786772%"
+-                                 top: "72.6767%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"39.0...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "39.00868888685898%"
+-                                 left: "65.4672%"
++                                 top: "6.48012394102464%"
+-                                 top: "34.2455%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"87.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "87.13852431329315%"
+-                                 left: "20.9225%"
++                                 top: "89.87243520963739%"
+-                                 top: "17.1082%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"28.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "28.72115134404647%"
+-                                 left: "34.1382%"
++                                 top: "56.7249219784689%"
+-                                 top: "87.1152%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"64.4...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "64.45821095616388%"
+-                                 left: "88.5088%"
++                                 top: "18.999597637806875%"
+-                                 top: "54.3956%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"35.3...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "35.389412946061725%"
+-                                 left: "86.9858%"
++                                 top: "21.111428836615296%"
+-                                 top: "3.60211%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"24.3...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "24.38751386092102%"
+-                                 left: "6.73154%"
++                                 top: "83.05308890518147%"
+-                                 top: "53.2798%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"52.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "52.12354690628067%"
+-                                 left: "38.5121%"
++                                 top: "33.34887468615319%"
+-                                 top: "47.4881%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"72.3...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "72.35841178528769%"
+-                                 left: "91.7949%"
++                                 top: "85.20397462274417%"
+-                                 top: "2.51968%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"17.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "17.144124163655682%"
+-                                 left: "73.7863%"
++                                 top: "92.18201526548302%"
+-                                 top: "19.3047%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"31.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "31.128438510254274%"
+-                                 left: "81.9636%"
++                                 top: "25.35626331156071%"
+-                                 top: "21.0963%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"66.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "66.80933840313578%"
+-                                 left: "78.7035%"
++                                 top: "45.72524757308233%"
+-                                 top: "88.502%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"76.0...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "76.09821780206461%"
+-                                 left: "82.9523%"
++                                 top: "19.46087290018478%"
+-                                 top: "73.1488%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"20.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "20.198314968028708%"
+-                                 left: "82.1861%"
++                                 top: "81.45933750506848%"
+-                                 top: "56.0316%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"99.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "99.27466335084864%"
+-                                 left: "18.7605%"
++                                 top: "66.395568149845%"
+-                                 top: "24.7409%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"78.9...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "78.97650884019552%"
+-                                 left: "74.192%"
++                                 top: "74.21334405550873%"
+-                                 top: "46.367%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"68.9...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "68.90325075769162%"
+-                                 left: "63.0889%"
++                                 top: "75.96608153299506%"
+-                                 top: "7.71963%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                        ...
+                    ...
+              ...
+            ...
+
+[00:18:52.412] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:52.412] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:52.412] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553738684}
+[00:18:57.649] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login/professor color: rgb(120, 120, 120) color: inherit {"dp":"/login/professor","o":"http://localhost:3000/login/professor","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553743936}
+[00:19:15.704] Server  LOG      ○ Compiling /dashboard/professor ...
+[00:19:17.813] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/professor color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/professor","o":"http://localhost:3000/dashboard/professor","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553763791}
+[00:19:27.466] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/professor/turmas color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/professor/turmas","o":"http://localhost:3000/dashboard/professor/turmas","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553773796}
+[00:19:34.820] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/professor/notas color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/professor/notas","o":"http://localhost:3000/dashboard/professor/notas","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553781054}
+[00:20:03.229] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/professor/relatorios color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/professor/relatorios","o":"http://localhost:3000/dashboard/professor/relatorios","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553809239}
+[00:20:31.539] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/professor/mensagens color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/professor/mensagens","o":"http://localhost:3000/dashboard/professor/mensagens","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553837869}
+[00:20:48.701] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/professor/perfil color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/professor/perfil","o":"http://localhost:3000/dashboard/professor/perfil","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553855010}
+[00:20:56.976] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:57.834] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+      <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="page.tsx">
+                <SegmentTrieNode>
+                <HomePage>
+                  <main className="min-h-scre...">
+                    <Header>
+                    <HeroSection>
+                      <section className="relative m...">
+                        <div>
+                        <ParticleField>
+                          <div className="absolute i...">
+                            <motion.div className="absolute w..." style={{left:"32.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "32.16823920247875%"
+-                                 left: "64.5502%"
++                                 top: "93.39310860968648%"
+-                                 top: "23.8093%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"29.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "29.159403627654058%"
+-                                 left: "51.7143%"
++                                 top: "58.02485096027154%"
+-                                 top: "6.92641%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"21.5...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "21.53837861434107%"
+-                                 left: "38.1735%"
++                                 top: "54.768895807802984%"
+-                                 top: "3.93101%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"11.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "11.712524767422028%"
+-                                 left: "87.567%"
++                                 top: "52.6547221042433%"
+-                                 top: "15.5901%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"80.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "80.12037601601712%"
+-                                 left: "85.9476%"
++                                 top: "75.83384414192919%"
+-                                 top: "61.3513%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"0.51...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "0.5155528818514554%"
+-                                 left: "19.7643%"
++                                 top: "21.40607622985592%"
+-                                 top: "53.5109%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"43.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "43.89008805866328%"
+-                                 left: "79.8892%"
++                                 top: "0.7808468226449317%"
+-                                 top: "35.5493%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"98.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "98.71909466895875%"
+-                                 left: "70.0172%"
++                                 top: "59.56224977352461%"
+-                                 top: "61.5841%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"41.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "41.107324691848525%"
+-                                 left: "90.1357%"
++                                 top: "67.16947930361144%"
+-                                 top: "36.9811%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"40.6...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "40.68112437143439%"
+-                                 left: "9.53585%"
++                                 top: "9.213228362524116%"
+-                                 top: "23.415%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"92.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "92.75552226162732%"
+-                                 left: "51.694%"
++                                 top: "28.624312318210986%"
+-                                 top: "58.0261%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"20.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "20.78804476937215%"
+-                                 left: "31.2725%"
++                                 top: "36.74571658689706%"
+-                                 top: "46.7777%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"91.0...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "91.02382705760746%"
+-                                 left: "46.3026%"
++                                 top: "84.88080666717511%"
+-                                 top: "66.8811%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"21.2...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "21.299961644185426%"
+-                                 left: "43.1167%"
++                                 top: "80.86310388057233%"
+-                                 top: "86.2494%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"20.0...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "20.06163470426404%"
+-                                 left: "50.8224%"
++                                 top: "66.23011436397832%"
+-                                 top: "61.8092%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"15.1...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "15.194179674760754%"
+-                                 left: "78.7584%"
++                                 top: "68.26249189448981%"
+-                                 top: "96.3691%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"16.9...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "16.958538018109227%"
+-                                 left: "43.6133%"
++                                 top: "63.777907307923584%"
+-                                 top: "41.5164%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"18.8...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "18.866950165784846%"
+-                                 left: "25.0029%"
++                                 top: "10.124092733389567%"
+-                                 top: "80.7023%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"36.7...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "36.71602470393231%"
+-                                 left: "41.7567%"
++                                 top: "75.23130193186437%"
+-                                 top: "32.5685%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                            <motion.div className="absolute w..." style={{left:"59.9...", ...}} animate={{y:[...], ...}} ...>
+                              <div
+                                className="absolute w-2 h-2 bg-primary/20 rounded-full"
+                                style={{
++                                 left: "59.905709159126296%"
+-                                 left: "11.364%"
++                                 top: "98.99986293758822%"
+-                                 top: "14.7283%"
+                                }}
+                                ref={function useMotionRef.useCallback}
+                              >
+                        ...
+                    ...
+              ...
+            ...
+
+[00:20:58.106] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:20:58.106] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:20:58.106] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553864364}
+[00:21:21.680] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin","o":"http://localhost:3000/dashboard/admin","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553887427}
+[00:21:36.118] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/alunos color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/alunos","o":"http://localhost:3000/dashboard/admin/alunos","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553902332}
+[00:21:44.287] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/professores color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/professores","o":"http://localhost:3000/dashboard/admin/professores","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553910498}
+[00:21:49.054] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/encarregados color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/encarregados","o":"http://localhost:3000/dashboard/admin/encarregados","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553915388}
+[00:21:52.101] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:21:52.101] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:21:56.938] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/gestao-academica color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/gestao-academica","o":"http://localhost:3000/dashboard/admin/gestao-academica","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553923256}
+[00:22:05.193] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/cursos color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/cursos","o":"http://localhost:3000/dashboard/admin/cursos","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553931531}
+[00:22:15.030] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/disciplinas color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/disciplinas","o":"http://localhost:3000/dashboard/admin/disciplinas","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553941361}
+[00:22:26.144] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/turmas color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/turmas","o":"http://localhost:3000/dashboard/admin/turmas","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553952469}
+[00:22:33.220] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/horarios color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/horarios","o":"http://localhost:3000/dashboard/admin/horarios","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553959484}
+[00:22:46.544] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/anos-lectivos color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/anos-lectivos","o":"http://localhost:3000/dashboard/admin/anos-lectivos","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553972860}
+[00:22:54.471] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/validacao-notas color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/validacao-notas","o":"http://localhost:3000/dashboard/admin/validacao-notas","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553980742}
+[00:23:07.602] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/boletins color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/boletins","o":"http://localhost:3000/dashboard/admin/boletins","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553993905}
+[00:23:11.793] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:23:11.794] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:23:28.930] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/validacao-notas color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/validacao-notas","o":"http://localhost:3000/dashboard/admin/validacao-notas","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765554015155}
+[00:23:35.730] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/relatorios color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/relatorios","o":"http://localhost:3000/dashboard/admin/relatorios","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765554021689}
+[00:23:44.685] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/estatisticas color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/estatisticas","o":"http://localhost:3000/dashboard/admin/estatisticas","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765554030682}
+[00:23:52.751] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard/admin/configuracoes color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard/admin/configuracoes","o":"http://localhost:3000/dashboard/admin/configuracoes","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765554038936}

@@ -1,0 +1,242 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin",
+      "regex": "^/dashboard/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/alunos",
+      "regex": "^/dashboard/admin/alunos(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/alunos(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/anos-lectivos",
+      "regex": "^/dashboard/admin/anos\\-lectivos(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/anos\\-lectivos(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/boletins",
+      "regex": "^/dashboard/admin/boletins(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/boletins(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/configuracoes",
+      "regex": "^/dashboard/admin/configuracoes(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/configuracoes(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/cursos",
+      "regex": "^/dashboard/admin/cursos(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/cursos(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/disciplinas",
+      "regex": "^/dashboard/admin/disciplinas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/disciplinas(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/encarregados",
+      "regex": "^/dashboard/admin/encarregados(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/encarregados(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/estatisticas",
+      "regex": "^/dashboard/admin/estatisticas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/estatisticas(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/gestao-academica",
+      "regex": "^/dashboard/admin/gestao\\-academica(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/gestao\\-academica(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/horarios",
+      "regex": "^/dashboard/admin/horarios(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/horarios(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/professores",
+      "regex": "^/dashboard/admin/professores(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/professores(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/relatorios",
+      "regex": "^/dashboard/admin/relatorios(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/relatorios(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/turmas",
+      "regex": "^/dashboard/admin/turmas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/turmas(?:/)?$"
+    },
+    {
+      "page": "/dashboard/admin/validacao-notas",
+      "regex": "^/dashboard/admin/validacao\\-notas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/admin/validacao\\-notas(?:/)?$"
+    },
+    {
+      "page": "/dashboard/aluno",
+      "regex": "^/dashboard/aluno(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/aluno(?:/)?$"
+    },
+    {
+      "page": "/dashboard/aluno/avisos",
+      "regex": "^/dashboard/aluno/avisos(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/aluno/avisos(?:/)?$"
+    },
+    {
+      "page": "/dashboard/aluno/boletim",
+      "regex": "^/dashboard/aluno/boletim(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/aluno/boletim(?:/)?$"
+    },
+    {
+      "page": "/dashboard/aluno/historico",
+      "regex": "^/dashboard/aluno/historico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/aluno/historico(?:/)?$"
+    },
+    {
+      "page": "/dashboard/aluno/horario",
+      "regex": "^/dashboard/aluno/horario(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/aluno/horario(?:/)?$"
+    },
+    {
+      "page": "/dashboard/aluno/notas",
+      "regex": "^/dashboard/aluno/notas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/aluno/notas(?:/)?$"
+    },
+    {
+      "page": "/dashboard/aluno/perfil",
+      "regex": "^/dashboard/aluno/perfil(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/aluno/perfil(?:/)?$"
+    },
+    {
+      "page": "/dashboard/professor",
+      "regex": "^/dashboard/professor(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/professor(?:/)?$"
+    },
+    {
+      "page": "/dashboard/professor/mensagens",
+      "regex": "^/dashboard/professor/mensagens(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/professor/mensagens(?:/)?$"
+    },
+    {
+      "page": "/dashboard/professor/notas",
+      "regex": "^/dashboard/professor/notas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/professor/notas(?:/)?$"
+    },
+    {
+      "page": "/dashboard/professor/perfil",
+      "regex": "^/dashboard/professor/perfil(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/professor/perfil(?:/)?$"
+    },
+    {
+      "page": "/dashboard/professor/relatorios",
+      "regex": "^/dashboard/professor/relatorios(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/professor/relatorios(?:/)?$"
+    },
+    {
+      "page": "/dashboard/professor/turmas",
+      "regex": "^/dashboard/professor/turmas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/professor/turmas(?:/)?$"
+    },
+    {
+      "page": "/login/aluno",
+      "regex": "^/login/aluno(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login/aluno(?:/)?$"
+    },
+    {
+      "page": "/login/professor",
+      "regex": "^/login/professor(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login/professor(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

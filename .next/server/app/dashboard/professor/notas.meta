@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/professor/layout,_N_T_/dashboard/professor/notas/layout,_N_T_/dashboard/professor/notas/page,_N_T_/dashboard/professor/notas"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/dashboard/professor/notas/__PAGE__",
+    "/dashboard/professor/notas",
+    "/dashboard/professor",
+    "/dashboard",
+    "/_index",
+    "/_head"
+  ]
+}
